@@ -51,6 +51,7 @@ function steeped_setup(): void {
 	wp_delete_post( 1, true );
 	wp_delete_post( 2, true );
 	flush_rewrite_rules();
+	update_option( 'steeped_setup_done', time() );
 }
 
 /** One zone for everywhere: $6 flat, free over $50. */

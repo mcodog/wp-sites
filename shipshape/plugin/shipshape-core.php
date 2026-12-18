@@ -16,3 +16,4 @@ define( 'SHIPSHAPE_CORE_DIR', __DIR__ );
 require_once __DIR__ . '/inc/roles.php';
 require_once __DIR__ . '/inc/submissions.php';
 require_once __DIR__ . '/inc/forms.php';
+require_once __DIR__ . '/inc/setup-screen.php';

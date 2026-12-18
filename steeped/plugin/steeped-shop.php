@@ -15,3 +15,4 @@ defined( 'ABSPATH' ) || exit;
 require_once __DIR__ . '/inc/categories.php';
 require_once __DIR__ . '/inc/demo-payment.php';
 require_once __DIR__ . '/inc/shipping.php';
+require_once __DIR__ . '/inc/setup-screen.php';

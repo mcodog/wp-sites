@@ -68,6 +68,7 @@ function shipshape_setup(): void {
 	wp_delete_post( 2, true );
 
 	flush_rewrite_rules();
+	update_option( 'shipshape_setup_done', time() );
 }
 
 function shipshape_sample_roles(): array {
