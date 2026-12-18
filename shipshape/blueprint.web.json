@@ -1,0 +1,54 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Shipshape",
+		"description": "A WordPress demo by Mark Codog. Fictional business; nothing here is real.",
+		"author": "mcodog",
+		"categories": [
+			"Portfolio"
+		]
+	},
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.3",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"login": true,
+	"steps": [
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "git:directory",
+				"url": "https://github.com/mcodog/wp-sites",
+				"ref": "main",
+				"refType": "branch",
+				"path": "shipshape/plugin"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "shipshape-core"
+			}
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "git:directory",
+				"url": "https://github.com/mcodog/wp-sites",
+				"ref": "main",
+				"refType": "branch",
+				"path": "shipshape/theme"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "shipshape"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require \"/wordpress/wp-load.php\"; require WP_PLUGIN_DIR . \"/shipshape-core/setup.php\"; shipshape_setup();"
+		}
+	]
+}

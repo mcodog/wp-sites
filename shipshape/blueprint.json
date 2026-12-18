@@ -1,0 +1,15 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"landingPage": "/",
+	"preferredVersions": { "php": "8.3", "wp": "latest" },
+	"features": { "networking": true },
+	"login": true,
+	"steps": [
+		{ "step": "activatePlugin", "pluginPath": "shipshape-core/shipshape-core.php" },
+		{ "step": "activateTheme", "themeFolderName": "shipshape" },
+		{
+			"step": "runPHP",
+			"code": "<?php require '/wordpress/wp-load.php'; require WP_PLUGIN_DIR . '/shipshape-core/setup.php'; shipshape_setup();"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+<!-- wp:template-part {"slug":"header","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","className":"st-main st-shop","layout":{"type":"constrained"}} -->
+<main class="wp-block-group alignfull st-main st-shop" id="main">
+	<!-- wp:group {"align":"wide","className":"st-shop-head","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide st-shop-head">
+		<!-- wp:woocommerce/breadcrumbs {"className":"st-crumbs"} /-->
+		<!-- wp:query-title {"type":"archive","showPrefix":false,"className":"st-shop-title"} /-->
+		<!-- wp:term-description {"className":"st-shop-desc"} /-->
+		<!-- wp:group {"className":"st-shop-tools","layout":{"type":"flex","justifyContent":"space-between"}} -->
+		<div class="wp-block-group st-shop-tools">
+			<!-- wp:woocommerce/product-results-count /-->
+			<!-- wp:woocommerce/catalog-sorting /-->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+	<!-- wp:woocommerce/store-notices /-->
+	<!-- wp:woocommerce/product-collection {"queryId":2,"query":{"perPage":12,"pages":0,"offset":0,"postType":"product","order":"asc","orderBy":"menu_order","search":"","exclude":[],"inherit":true,"taxQuery":{},"isProductCollectionBlock":true,"featured":false,"woocommerceOnSale":false,"woocommerceStockStatus":["instock","outofstock","onbackorder"],"woocommerceAttributes":[],"woocommerceHandPickedProducts":[]},"tagName":"div","displayLayout":{"type":"flex","columns":3,"shrinkColumns":true},"queryContextIncludes":["collection"],"className":"alignwide st-grid"} -->
+	<div class="wp-block-woocommerce-product-collection alignwide st-grid">
+		<!-- wp:woocommerce/product-template -->
+			<!-- wp:woocommerce/product-image {"imageSizing":"thumbnail","isDescendentOfQueryLoop":true,"aspectRatio":"4/5","scale":"cover"} /-->
+			<!-- wp:group {"className":"st-card__body","layout":{"type":"default"}} -->
+			<div class="wp-block-group st-card__body">
+				<!-- wp:post-title {"level":3,"isLink":true,"className":"st-card__title","__woocommerceNamespace":"woocommerce/product-collection/product-title"} /-->
+				<!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"className":"st-card__price"} /-->
+			</div>
+			<!-- /wp:group -->
+			<!-- wp:post-excerpt {"excerptLength":16,"className":"st-card__excerpt","__woocommerceNamespace":"woocommerce/product-collection/product-summary"} /-->
+			<!-- wp:woocommerce/product-button {"isDescendentOfQueryLoop":true,"className":"st-card__button"} /-->
+		<!-- /wp:woocommerce/product-template -->
+	</div>
+	<!-- /wp:woocommerce/product-collection -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div"} /-->

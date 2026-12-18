@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T01:35:09.032Z",
+  "title": "Design System: Steeped",
+  "extensions": {
+    "colorMeta": {
+      "olive": {
+        "role": "primary",
+        "displayName": "Matcha Olive",
+        "canonical": "oklch(39.5% 0.032 110.2)",
+        "tonalRamp": [
+          "oklch(15% 0.032 110.2)",
+          "oklch(25% 0.032 110.2)",
+          "oklch(35% 0.032 110.2)",
+          "oklch(45% 0.032 110.2)",
+          "oklch(58% 0.032 110.2)",
+          "oklch(70% 0.032 110.2)",
+          "oklch(82% 0.032 110.2)",
+          "oklch(95% 0.032 110.2)"
+        ]
+      },
+      "deep-olive": {
+        "role": "primary",
+        "displayName": "Deep Olive",
+        "canonical": "oklch(35.0% 0.028 110.6)",
+        "tonalRamp": [
+          "oklch(15% 0.028 110.6)",
+          "oklch(25% 0.028 110.6)",
+          "oklch(35% 0.028 110.6)",
+          "oklch(45% 0.028 110.6)",
+          "oklch(58% 0.028 110.6)",
+          "oklch(70% 0.028 110.6)",
+          "oklch(82% 0.028 110.6)",
+          "oklch(95% 0.028 110.6)"
+        ],
+        "note": "Normative value is color-mix(in srgb, olive 72%, #1d1e14), about #3b3c2b."
+      },
+      "moss": {
+        "role": "neutral",
+        "displayName": "Moss",
+        "canonical": "oklch(46.7% 0.035 109.8)",
+        "tonalRamp": [
+          "oklch(15% 0.035 109.8)",
+          "oklch(25% 0.035 109.8)",
+          "oklch(35% 0.035 109.8)",
+          "oklch(45% 0.035 109.8)",
+          "oklch(58% 0.035 109.8)",
+          "oklch(70% 0.035 109.8)",
+          "oklch(82% 0.035 109.8)",
+          "oklch(95% 0.035 109.8)"
+        ]
+      },
+      "rice": {
+        "role": "neutral",
+        "displayName": "Rice Paper",
+        "canonical": "oklch(91.4% 0.021 74.7)",
+        "tonalRamp": [
+          "oklch(15% 0.021 74.7)",
+          "oklch(25% 0.021 74.7)",
+          "oklch(35% 0.021 74.7)",
+          "oklch(45% 0.021 74.7)",
+          "oklch(58% 0.021 74.7)",
+          "oklch(70% 0.021 74.7)",
+          "oklch(82% 0.021 74.7)",
+          "oklch(95% 0.021 74.7)"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "canonical": "oklch(89.0% 0.028 70.9)",
+        "tonalRamp": [
+          "oklch(15% 0.028 70.9)",
+          "oklch(25% 0.028 70.9)",
+          "oklch(35% 0.028 70.9)",
+          "oklch(45% 0.028 70.9)",
+          "oklch(58% 0.028 70.9)",
+          "oklch(70% 0.028 70.9)",
+          "oklch(82% 0.028 70.9)",
+          "oklch(95% 0.028 70.9)"
+        ]
+      },
+      "oat": {
+        "role": "neutral",
+        "displayName": "Oat",
+        "canonical": "oklch(79.7% 0.033 73.4)",
+        "tonalRamp": [
+          "oklch(15% 0.033 73.4)",
+          "oklch(25% 0.033 73.4)",
+          "oklch(35% 0.033 73.4)",
+          "oklch(45% 0.033 73.4)",
+          "oklch(58% 0.033 73.4)",
+          "oklch(70% 0.033 73.4)",
+          "oklch(82% 0.033 73.4)",
+          "oklch(95% 0.033 73.4)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule (oat-olive hairline)",
+        "canonical": "oklch(74.0% 0.032 78.7)",
+        "tonalRamp": [
+          "oklch(15% 0.032 78.7)",
+          "oklch(25% 0.032 78.7)",
+          "oklch(35% 0.032 78.7)",
+          "oklch(45% 0.032 78.7)",
+          "oklch(58% 0.032 78.7)",
+          "oklch(70% 0.032 78.7)",
+          "oklch(82% 0.032 78.7)",
+          "oklch(95% 0.032 78.7)"
+        ],
+        "note": "Normative value is color-mix(in srgb, oat 85%, olive), about #b6a995."
+      },
+      "umber": {
+        "role": "secondary",
+        "displayName": "Umber",
+        "canonical": "oklch(52.0% 0.046 77.6)",
+        "tonalRamp": [
+          "oklch(15% 0.046 77.6)",
+          "oklch(25% 0.046 77.6)",
+          "oklch(35% 0.046 77.6)",
+          "oklch(45% 0.046 77.6)",
+          "oklch(58% 0.046 77.6)",
+          "oklch(70% 0.046 77.6)",
+          "oklch(82% 0.046 77.6)",
+          "oklch(95% 0.046 77.6)"
+        ]
+      },
+      "charcoal": {
+        "role": "neutral",
+        "displayName": "Charcoal (ink only)",
+        "canonical": "oklch(20.8% 0.004 106.7)",
+        "tonalRamp": [
+          "oklch(15% 0.004 106.7)",
+          "oklch(25% 0.004 106.7)",
+          "oklch(35% 0.004 106.7)",
+          "oklch(45% 0.004 106.7)",
+          "oklch(58% 0.004 106.7)",
+          "oklch(70% 0.004 106.7)",
+          "oklch(82% 0.004 106.7)",
+          "oklch(95% 0.004 106.7)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only, about 9ch, uppercase."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Shop, category, page and product titles, uppercase. theme.json fluid preset 2.25 to 4rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Home section titles, related heading, checkout step titles."
+      },
+      "card-title": {
+        "displayName": "Card title",
+        "purpose": "Product names in grids, cart and order summary."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Site title in the header (1.5rem) and footer (1.75rem)."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero subline, ritual lead, product summary, shop description. Fluid 1.125 to 1.3125rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Card excerpts, prices, promise text, toolbars."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Filled buttons, uppercase."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav, breadcrumbs, footer column heads, step names, counts, card buttons; uppercase, 0.18 to 0.22em."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tin-lift",
+        "value": "0 14px 30px -22px rgb(71 72 52 / 0.55)",
+        "purpose": "Under a product image while its card is hovered; never at rest."
+      },
+      {
+        "name": "disc-ring",
+        "value": "0 0 0 1px color-mix(in srgb, #cabaa6 70%, transparent)",
+        "purpose": "Category disc border; becomes 0 0 0 1px #474834 on hover."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid #474834; outline-offset: 3px",
+        "purpose": "Every focusable element."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "The one curve for every transition."
+      },
+      {
+        "name": "color",
+        "value": "0.3s",
+        "purpose": "Button fill, text and border colour."
+      },
+      {
+        "name": "underline",
+        "value": "0.35s",
+        "purpose": "Nav underline drawing from the left."
+      },
+      {
+        "name": "reveal",
+        "value": "0.4s opacity, 0.5s grid-template-rows",
+        "purpose": "Tasting-line reveal on product cards, pointer devices only."
+      },
+      {
+        "name": "photo",
+        "value": "0.8s to 0.9s",
+        "purpose": "Card photo lift (translateY -2.5%) and category disc zoom."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition-duration: 0.01ms",
+        "purpose": "prefers-reduced-motion turns every transition off."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "600px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "four-up",
+        "value": "1080px"
+      },
+      {
+        "name": "hero-lead",
+        "value": "1360px"
+      },
+      {
+        "name": "footer-sprig",
+        "value": "1500px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Olive fill on rice paper: buy, place order, cart and checkout actions. Hover goes to deep olive.",
+      "html": "<button class=\"ds-btn-primary\">Add to cart</button>",
+      "css": ":host{--olive:#474834;--deep:color-mix(in srgb,#474834 72%,#1d1e14);--rice:#ebe1d4;--cream:#e7d8c7;--oat:#cabaa6;--umber:#78664b;--charcoal:#181816;--ease:cubic-bezier(0.22,1,0.36,1);--display:Marcellus,\"Times New Roman\",serif;--body:Jost,ui-sans-serif,system-ui,sans-serif} .ds-btn-primary{font-family:var(--body);font-size:0.75rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;border:0;border-radius:2px;padding:1rem 1.75rem;cursor:pointer;transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);background:var(--olive);color:var(--cream)} .ds-btn-primary:hover{background:var(--deep)} .ds-btn-primary:focus-visible{outline:2px solid var(--olive);outline-offset:3px}"
+    },
+    {
+      "name": "Cream Button",
+      "kind": "button",
+      "refersTo": "button-cream",
+      "description": "The only button on an olive field (hero, ritual band). Hover lightens to rice with deep-olive text.",
+      "html": "<div class=\"ds-field\"><a class=\"ds-btn-cream\" href=\"#\">Shop the teas</a></div>",
+      "css": ":host{--olive:#474834;--deep:color-mix(in srgb,#474834 72%,#1d1e14);--rice:#ebe1d4;--cream:#e7d8c7;--oat:#cabaa6;--umber:#78664b;--charcoal:#181816;--ease:cubic-bezier(0.22,1,0.36,1);--display:Marcellus,\"Times New Roman\",serif;--body:Jost,ui-sans-serif,system-ui,sans-serif} .ds-field{background:var(--olive);padding:2rem} .ds-btn-cream{font-family:var(--body);font-size:0.75rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;border:0;border-radius:2px;padding:1rem 1.75rem;cursor:pointer;transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);display:inline-block;text-decoration:none;background:var(--cream);color:var(--olive)} .ds-btn-cream:hover{background:var(--rice);color:var(--deep)} .ds-btn-cream:focus-visible{outline:2px solid var(--cream);outline-offset:3px}"
+    },
+    {
+      "name": "Card Button",
+      "kind": "button",
+      "refersTo": "button-card",
+      "description": "Small outlined add-to-cart on product cards; fills solid olive on hover.",
+      "html": "<button class=\"ds-btn-card\">Add to cart</button>",
+      "css": ":host{--olive:#474834;--deep:color-mix(in srgb,#474834 72%,#1d1e14);--rice:#ebe1d4;--cream:#e7d8c7;--oat:#cabaa6;--umber:#78664b;--charcoal:#181816;--ease:cubic-bezier(0.22,1,0.36,1);--display:Marcellus,\"Times New Roman\",serif;--body:Jost,ui-sans-serif,system-ui,sans-serif} .ds-btn-card{font-family:var(--body);font-size:0.6875rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;background:transparent;color:var(--olive);border:1px solid color-mix(in srgb,var(--olive) 45%,transparent);border-radius:2px;padding:0.7rem 1.1rem;cursor:pointer;transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)} .ds-btn-card:hover{background:var(--olive);color:var(--cream);border-color:var(--olive)} .ds-btn-card:focus-visible{outline:2px solid var(--olive);outline-offset:3px}"
+    },
+    {
+      "name": "Product Card",
+      "kind": "card",
+      "refersTo": "button-card",
+      "description": "Signature: the photo on cream lifts translateY(-2.5%), no scale, with a soft olive shadow, and the tasting line opens on pointer devices; on touch the line always shows.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card__img\"><div class=\"ds-card__photo\"></div></div><div class=\"ds-card__body\"><h3 class=\"ds-card__title\"><a href=\"#\">Ceremonial matcha</a></h3><span class=\"ds-card__price\">$32.00</span></div><div class=\"ds-card__excerpt\"><p>Bright, grassy and sweet, with a long umami finish.</p></div></article>",
+      "css": ":host{--olive:#474834;--deep:color-mix(in srgb,#474834 72%,#1d1e14);--rice:#ebe1d4;--cream:#e7d8c7;--oat:#cabaa6;--umber:#78664b;--charcoal:#181816;--ease:cubic-bezier(0.22,1,0.36,1);--display:Marcellus,\"Times New Roman\",serif;--body:Jost,ui-sans-serif,system-ui,sans-serif} .ds-card{position:relative;width:16rem;background:var(--rice);font-family:var(--body);padding:1rem} .ds-card__img{border-radius:2px;overflow:hidden;background:var(--cream);margin-bottom:1.1rem;transition:box-shadow .6s var(--ease)} .ds-card__photo{aspect-ratio:4/5;background:var(--cream);transform-origin:50% 70%;transition:transform .9s var(--ease)} .ds-card:hover .ds-card__photo,.ds-card:focus-within .ds-card__photo{transform:translateY(-2.5%)} .ds-card:hover .ds-card__img{box-shadow:0 14px 30px -22px rgb(71 72 52 / .55)} .ds-card__body{display:flex;justify-content:space-between;align-items:baseline;gap:1rem} .ds-card__title{margin:0;font-family:var(--display);font-weight:400;font-size:1rem;letter-spacing:.16em;line-height:1.35;text-transform:uppercase} .ds-card__title a{color:var(--olive);text-decoration:none} .ds-card__title a::after{content:\"\";position:absolute;inset:0} .ds-card__title a:focus-visible{outline:2px solid var(--olive);outline-offset:3px} .ds-card__price{font-size:.875rem;letter-spacing:.08em;color:var(--umber);white-space:nowrap} .ds-card__excerpt{margin-top:.55rem;font-size:.875rem;line-height:1.55;color:color-mix(in srgb,var(--charcoal) 78%,var(--rice))} .ds-card__excerpt p{margin:0} @media (hover:hover){.ds-card__excerpt{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .5s var(--ease),opacity .4s var(--ease)} .ds-card__excerpt>*{overflow:hidden} .ds-card:hover .ds-card__excerpt,.ds-card:focus-within .ds-card__excerpt{grid-template-rows:1fr;opacity:1}}"
+    },
+    {
+      "name": "Category Disc",
+      "kind": "custom",
+      "refersTo": "category-disc",
+      "description": "Round photo crop on cream with a 1px oat ring; the crop zooms 1.22 to 1.3 and the ring turns olive on hover.",
+      "html": "<a class=\"ds-cat\" href=\"#\"><span class=\"ds-cat__disc\"><span class=\"ds-cat__img\"></span></span><span class=\"ds-cat__name\">Matcha</span><span class=\"ds-cat__count\">3 items</span></a>",
+      "css": ":host{--olive:#474834;--deep:color-mix(in srgb,#474834 72%,#1d1e14);--rice:#ebe1d4;--cream:#e7d8c7;--oat:#cabaa6;--umber:#78664b;--charcoal:#181816;--ease:cubic-bezier(0.22,1,0.36,1);--display:Marcellus,\"Times New Roman\",serif;--body:Jost,ui-sans-serif,system-ui,sans-serif} .ds-cat{display:inline-flex;flex-direction:column;align-items:center;gap:.35rem;text-decoration:none;color:var(--olive);font-family:var(--body)} .ds-cat__disc{width:10rem;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--cream);margin-bottom:1rem;box-shadow:0 0 0 1px color-mix(in srgb,var(--oat) 70%,transparent);transition:box-shadow .4s var(--ease)} .ds-cat__img{display:block;width:100%;height:100%;background:var(--cream);transform:scale(1.22);transition:transform .8s var(--ease)} .ds-cat:hover .ds-cat__img{transform:scale(1.3)} .ds-cat:hover .ds-cat__disc{box-shadow:0 0 0 1px var(--olive)} .ds-cat__name{font-family:var(--display);font-size:1.0625rem;letter-spacing:.2em;text-transform:uppercase} .ds-cat__count{font-size:.6875rem;letter-spacing:.16em;text-transform:uppercase;color:var(--umber)} .ds-cat:focus-visible{outline:2px solid var(--olive);outline-offset:3px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Checkout field: near-white rice, 1px oat border, olive border and 1px ring on focus.",
+      "html": "<input class=\"ds-input\" type=\"email\" placeholder=\"Email address\" value=\"mark@solyra.dev\">",
+      "css": ":host{--olive:#474834;--deep:color-mix(in srgb,#474834 72%,#1d1e14);--rice:#ebe1d4;--cream:#e7d8c7;--oat:#cabaa6;--umber:#78664b;--charcoal:#181816;--ease:cubic-bezier(0.22,1,0.36,1);--display:Marcellus,\"Times New Roman\",serif;--body:Jost,ui-sans-serif,system-ui,sans-serif} .ds-input{font-family:var(--body);font-size:1rem;color:var(--charcoal);background:color-mix(in srgb,var(--rice) 60%,#fff);border:1px solid var(--oat);border-radius:2px;padding:.9rem 1rem;width:18rem} .ds-input:focus{outline:0;border-color:var(--olive);box-shadow:0 0 0 1px var(--olive)}"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "header",
+      "description": "Sticky rice-glass header: label-capital nav with a drawn underline, centred Marcellus wordmark, olive line icons.",
+      "html": "<header class=\"ds-header\"><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Shop all</a><a href=\"#\">Matcha</a><a href=\"#\">Leaf tea</a></nav><a class=\"ds-wordmark\" href=\"#\">Steeped</a><span class=\"ds-icons\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8.5\" r=\"3.75\"/><path d=\"M4.75 19.5c1.2-3.3 4-5 7.25-5s6.05 1.7 7.25 5\"/></svg></span></header>",
+      "css": ":host{--olive:#474834;--deep:color-mix(in srgb,#474834 72%,#1d1e14);--rice:#ebe1d4;--cream:#e7d8c7;--oat:#cabaa6;--umber:#78664b;--charcoal:#181816;--ease:cubic-bezier(0.22,1,0.36,1);--display:Marcellus,\"Times New Roman\",serif;--body:Jost,ui-sans-serif,system-ui,sans-serif} .ds-header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:4.75rem;padding:.5rem 2rem;background:color-mix(in srgb,var(--rice) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--oat) 85%,var(--olive));font-family:var(--body)} .ds-nav{display:flex;gap:1.75rem;font-size:.6875rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase} .ds-nav a{color:var(--olive);text-decoration:none;padding-block:.4rem;background:linear-gradient(currentColor 0 0) 0 100%/0 1px no-repeat;transition:background-size .35s var(--ease)} .ds-nav a:hover,.ds-nav a[aria-current]{background-size:100% 1px} .ds-nav a:focus-visible{outline:2px solid var(--olive);outline-offset:3px} .ds-wordmark{font-family:var(--display);font-size:1.5rem;letter-spacing:.34em;margin-right:-.34em;text-transform:uppercase;text-decoration:none;color:var(--olive)} .ds-icons{justify-self:end;color:var(--olive)}"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "refersTo": "footer",
+      "description": "Deep-olive closing band with cream wordmark, oat label heads and cream links.",
+      "html": "<footer class=\"ds-footer\"><div class=\"ds-footer__brand\"><span class=\"ds-footer__mark\">Steeped</span><p>Matcha and Japanese green tea, made slowly.</p></div><nav><p class=\"ds-footer__label\">Shop</p><a href=\"#\">Matcha</a><a href=\"#\">Leaf tea</a></nav></footer>",
+      "css": ":host{--olive:#474834;--deep:color-mix(in srgb,#474834 72%,#1d1e14);--rice:#ebe1d4;--cream:#e7d8c7;--oat:#cabaa6;--umber:#78664b;--charcoal:#181816;--ease:cubic-bezier(0.22,1,0.36,1);--display:Marcellus,\"Times New Roman\",serif;--body:Jost,ui-sans-serif,system-ui,sans-serif} .ds-footer{display:grid;grid-template-columns:2fr 1fr;gap:2.5rem;background:var(--deep);color:var(--cream);padding:3rem 2rem;font-family:var(--body)} .ds-footer__mark{font-family:var(--display);font-size:1.75rem;letter-spacing:.34em;text-transform:uppercase} .ds-footer__brand p{color:var(--oat);max-width:30ch;margin-top:1.25rem} .ds-footer nav{display:grid;gap:.6rem;align-content:start} .ds-footer__label{margin:0 0 .5rem;font-size:.6875rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--oat)} .ds-footer a{color:var(--cream);text-decoration:none} .ds-footer a:hover{text-decoration:underline} .ds-footer a:focus-visible{outline:2px solid var(--cream);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Opened Tin",
+    "overview": "Steeped reads like lifting the lid on a tea tin: a field of matcha olive, a field of rice-paper cream, and one product at a time sitting on a pale stone plinth in soft daylight. The site alternates between these two fields. Full-bleed olive bands (the hero's left field, the brewing ritual band) give the page its weight, and the rice-paper ground between them holds the products. The footer closes in a deeper olive.\n\nThe density is low and the pace is slow. Product cards carry a photo, a name in tracked capitals, a price and one outlined button. There are no badges, sale flashes or star ratings, and the build removes WooCommerce's sale flash in code. Type does most of the decorating: Marcellus in widely spaced capitals for anything that names something, and Jost for anything that explains. The only ornament is a single botanical line drawing, a tea sprig, which sits faintly in the corner of the hero and the footer.\n\nMotion is gentle and slow-settling. One long ease-out curve (`cubic-bezier(0.22, 1, 0.36, 1)`) runs on every transition, at 0.3s for colour and up to 0.9s for photo movement. Reduced motion turns all of it off.",
+    "keyCharacteristics": [
+      "Two fields, olive and rice paper, with cream type and buttons on olive and olive type and buttons on rice.",
+      "Marcellus capitals with 0.08 to 0.34em tracking for every name. Jost for every sentence.",
+      "Product photography on cream: soft daylight still life on pale stone, 4:5 crops.",
+      "Near-square corners (2px) everywhere except the round category thumbnails.",
+      "Hairline rules in an oat-olive mix divide things. Shadows don't.",
+      "A single sprig line drawing at 9 to 16% opacity is the only ornament."
+    ],
+    "rules": [
+      {
+        "name": "The Charcoal Is Ink Rule",
+        "body": "Charcoal colours text and nothing else. It is never a background, a band, a button fill or a hover state. Dark surfaces are olive or deep olive.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Olive Rule",
+        "body": "Olive is the only chromatic colour. Tints and mixes of olive, cream and oat build every surface, rule and button. Don't add a second accent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Deep Hover Rule",
+        "body": "Hovering an olive fill darkens it to deep olive. Hovering a cream fill lightens it to rice with deep-olive text. Hovering an outline fills it solid olive.",
+        "section": "colors"
+      },
+      {
+        "name": "The Names In Capitals Rule",
+        "body": "Anything that names a thing (wordmark, title, product, category, step) is set in uppercase Marcellus, or Jost label capitals at the small sizes. Anything that explains is set in sentence case Jost. Never set a sentence in tracked capitals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tracking Scales Down Rule",
+        "body": "The smaller the capitals, the wider the tracking: 0.08em on the hero and 0.34em on the wordmark. Small titles run 0.16 to 0.2em and labels 0.18 to 0.22em.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat At Rest Rule",
+        "body": "Nothing casts a shadow at rest. The one soft, olive-tinted shadow is a response to hover. Don't use hard or offset shadows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do build dark surfaces from olive (#474834) or deep olive (olive 72% with #1d1e14), and use deep olive for every hover on an olive fill.",
+      "Do put every product photo on cream, cropped 4:5, with 2px corners.",
+      "Do set names in Marcellus uppercase with 0.08 to 0.34em tracking, and sentences in Jost.",
+      "Do divide content with the 1px rule (oat 85% with olive) rather than boxes or shadows.",
+      "Do run transitions on `cubic-bezier(0.22, 1, 0.36, 1)`: 0.3s for colour, 0.35 to 0.5s for reveals, 0.8 to 0.9s for photo movement.",
+      "Do gate hover-only reveals behind `(hover: hover)` so touch users always see the content.",
+      "Do keep product images at the sizes WooCommerce gives them. The theme turns off WordPress's `sizes=\"auto\"` because it made lazy images reload and flash on resize."
+    ],
+    "donts": [
+      "Don't use charcoal (#181816) as a background, band, button fill or hover state.",
+      "Don't add a second chromatic accent. Umber is for small secondary text only.",
+      "Don't use colour gradients. (The nav underline is drawn with a solid single-colour background line, which is allowed.)",
+      "Don't add hard or offset shadows, or any shadow at rest.",
+      "Don't scale product photos on hover. The tin lifts (translateY -2.5%) and does not zoom. Only the category disc zooms its crop.",
+      "Don't add badges, sale flashes, star ratings, countdowns or modals on add to cart.",
+      "Don't add ornaments beyond the one sprig drawing.",
+      "Don't round corners past 2px, except for the circular category disc."
+    ]
+  }
+}

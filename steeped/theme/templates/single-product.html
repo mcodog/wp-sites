@@ -1,0 +1,52 @@
+<!-- wp:template-part {"slug":"header","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","className":"st-main st-single","layout":{"type":"constrained"}} -->
+<main class="wp-block-group alignfull st-main st-single" id="main">
+	<!-- wp:woocommerce/store-notices /-->
+	<!-- wp:group {"align":"wide","className":"st-product","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide st-product">
+		<!-- wp:woocommerce/product-image-gallery {"className":"st-product__media"} /-->
+		<!-- wp:group {"className":"st-product__info","layout":{"type":"default"}} -->
+		<div class="wp-block-group st-product__info">
+			<!-- wp:woocommerce/breadcrumbs {"className":"st-crumbs"} /-->
+			<!-- wp:post-title {"level":1,"className":"st-product__title","__woocommerceNamespace":"woocommerce/product-query/product-title"} /-->
+			<!-- wp:woocommerce/product-price {"isDescendentOfSingleProductTemplate":true,"className":"st-product__price"} /-->
+			<!-- wp:post-excerpt {"className":"st-product__summary","__woocommerceNamespace":"woocommerce/product-query/product-summary"} /-->
+			<!-- wp:woocommerce/add-to-cart-form {"className":"st-product__buy"} /-->
+			<!-- wp:paragraph {"className":"st-product__ship"} -->
+			<p class="st-product__ship">Free shipping on orders over $50. Otherwise a flat $6.</p>
+			<!-- /wp:paragraph -->
+			<!-- wp:post-content {"className":"st-product__how","layout":{"type":"default"}} /-->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+	<!-- wp:group {"align":"wide","className":"st-related","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide st-related">
+		<!-- wp:woocommerce/related-products {"className":"st-related__inner"} -->
+		<div class="wp-block-woocommerce-related-products st-related__inner">
+			<!-- wp:query {"queryId":3,"query":{"perPage":3,"pages":0,"offset":0,"postType":"product","order":"asc","orderBy":"title","author":"","search":"","exclude":[],"sticky":"","inherit":false},"namespace":"woocommerce/related-products","lock":{"remove":true,"move":true}} -->
+			<div class="wp-block-query">
+				<!-- wp:heading {"className":"st-section-title"} -->
+				<h2 class="wp-block-heading st-section-title">You might also like</h2>
+				<!-- /wp:heading -->
+				<!-- wp:post-template {"className":"products-block-post-template st-grid","layout":{"type":"grid","columnCount":2},"__woocommerceNamespace":"woocommerce/product-query/product-template"} -->
+					<!-- wp:woocommerce/product-image {"isDescendentOfQueryLoop":true,"aspectRatio":"4/5","scale":"cover"} /-->
+					<!-- wp:group {"className":"st-card__body","layout":{"type":"default"}} -->
+					<div class="wp-block-group st-card__body">
+						<!-- wp:post-title {"level":3,"isLink":true,"className":"st-card__title","__woocommerceNamespace":"woocommerce/product-query/product-title"} /-->
+						<!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"className":"st-card__price"} /-->
+					</div>
+					<!-- /wp:group -->
+					<!-- wp:woocommerce/product-button {"isDescendentOfQueryLoop":true,"className":"st-card__button"} /-->
+				<!-- /wp:post-template -->
+			</div>
+			<!-- /wp:query -->
+		</div>
+		<!-- /wp:woocommerce/related-products -->
+	</div>
+	<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div"} /-->

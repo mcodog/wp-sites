@@ -1,0 +1,64 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Steeped",
+		"description": "A WordPress demo by Mark Codog. Fictional business; nothing here is real.",
+		"author": "mcodog",
+		"categories": [
+			"Portfolio"
+		]
+	},
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.3",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"login": true,
+	"steps": [
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "woocommerce"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "git:directory",
+				"url": "https://github.com/mcodog/wp-sites",
+				"ref": "main",
+				"refType": "branch",
+				"path": "steeped/plugin"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "steeped-shop"
+			}
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "git:directory",
+				"url": "https://github.com/mcodog/wp-sites",
+				"ref": "main",
+				"refType": "branch",
+				"path": "steeped/theme"
+			},
+			"options": {
+				"activate": true,
+				"targetFolderName": "steeped"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require \"/wordpress/wp-load.php\"; require WP_PLUGIN_DIR . \"/steeped-shop/setup.php\"; steeped_setup();"
+		}
+	]
+}
