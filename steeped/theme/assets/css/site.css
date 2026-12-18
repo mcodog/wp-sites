@@ -46,6 +46,8 @@ a { text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
 .st-btn-cream .wp-block-button__link { background: var(--cream); color: var(--olive); }
 .st-btn-cream .wp-block-button__link:hover { background: var(--rice); color: var(--deep); }
 
+:where(.wp-site-blocks) > * { margin-block-start: 0; }
+
 /* ---------- Header ---------- */
 
 .st-header {
@@ -104,7 +106,7 @@ a { text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
 
 /* ---------- Main ---------- */
 
-.st-main { padding-block: 0; }
+.st-main { padding-block: 0; display: flow-root; }
 .st-main > .wp-block-post-content > * + * { margin-block-start: 0; }
 
 .st-section { padding-block: var(--wp--preset--spacing--50); }
